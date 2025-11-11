@@ -13,7 +13,6 @@
 
 - 📊 **Consumption Tracking**: Log and visualize monthly electricity and water usage
 - 💰 **Accurate Bill Calculation**: Real-time calculations using official Sri Lankan tariff rates
-- 🔮 **AI-Powered Predictions**: Forecast next month's consumption and bills using linear regression
 - 📈 **Interactive Charts**: Beautiful visualizations powered by Chart.js
 - 🏆 **Leaderboard System**: District and national rankings based on efficiency scores
 - 💡 **Smart Recommendations**: Personalized tips to reduce consumption and save money
