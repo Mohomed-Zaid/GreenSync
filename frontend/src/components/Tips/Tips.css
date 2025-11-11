@@ -1,0 +1,257 @@
+.tips {
+  padding: 40px 0;
+}
+
+.seasonal-banner {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: white;
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 32px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.seasonal-banner h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+.seasonal-banner ul {
+  list-style: none;
+  padding: 0;
+}
+
+.seasonal-banner li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+}
+
+.seasonal-banner li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  justify-content: center;
+}
+
+.tab {
+  padding: 12px 32px;
+  border: 2px solid #e5e7eb;
+  background: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #6b7280;
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border-color: #10b981;
+}
+
+.tab:hover:not(.active) {
+  border-color: #10b981;
+  color: #10b981;
+}
+
+.tips-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #10b981;
+}
+
+.tip-header {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.tip-header-content {
+  flex: 1;
+}
+
+.tip-header h3 {
+  font-size: 1.3rem;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tip-description {
+  color: #6b7280;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.tip-actions h4 {
+  color: #1f2937;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.tip-actions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tip-actions li {
+  padding: 10px 0;
+  padding-left: 28px;
+  position: relative;
+  color: #4b5563;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.tip-actions li:last-child {
+  border-bottom: none;
+}
+
+.tip-actions li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: bold;
+}
+
+.tip-savings {
+  margin-top: 16px;
+  padding: 12px;
+  background: #d1fae5;
+  color: #065f46;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.no-tips {
+  text-align: center;
+  padding: 64px 24px;
+  color: #9ca3af;
+}
+
+.no-tips p {
+  margin-top: 16px;
+  font-size: 1.1rem;
+}
+
+.appliance-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appliance-icon {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.appliance-card h3 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 16px;
+  font-size: 1.3rem;
+}
+
+.appliance-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.appliance-card li {
+  padding: 10px 0;
+  padding-left: 24px;
+  position: relative;
+  color: #4b5563;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.appliance-card li:last-child {
+  border-bottom: none;
+}
+
+.appliance-card li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: bold;
+}
+
+.quick-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.quick-tip {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 20px;
+  background: #f9fafb;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.quick-tip:hover {
+  background: #f3f4f6;
+  transform: translateY(-2px);
+}
+
+.quick-tip-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.quick-tip p {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .seasonal-banner {
+    flex-direction: column;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .quick-tips-grid {
+    grid-template-columns: 1fr;
+  }
+}

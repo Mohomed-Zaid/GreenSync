@@ -1,0 +1,158 @@
+.predictions {
+  padding: 40px 0;
+}
+
+.prediction-total {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  padding: 48px;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 32px;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.3);
+}
+
+.total-amount {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.total-label {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+
+.prediction-content {
+  padding: 8px 0;
+}
+
+.prediction-main {
+  text-align: center;
+  padding: 32px 0;
+  border-bottom: 2px solid #f3f4f6;
+  margin-bottom: 24px;
+}
+
+.prediction-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1f2937;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+}
+
+.prediction-unit {
+  font-size: 1.2rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.prediction-bill {
+  font-size: 1.5rem;
+  color: #10b981;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.prediction-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 8px;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.detail-value {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #1f2937;
+  text-transform: capitalize;
+}
+
+.confidence-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.no-prediction {
+  text-align: center;
+  padding: 64px 24px;
+  color: #9ca3af;
+}
+
+.no-prediction p:first-child {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.no-prediction-hint {
+  font-size: 0.9rem;
+}
+
+.how-it-works {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.how-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.how-number {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.how-item h4 {
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.how-item p {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .total-amount {
+    font-size: 2.5rem;
+  }
+
+  .prediction-value {
+    font-size: 2rem;
+  }
+}
